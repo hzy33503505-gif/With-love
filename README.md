@@ -4,11 +4,9 @@
 
 一个给 Codex 用的中文 Skill。它把这句提示落实到协作里，能替用户省一步就省一步，发现问题也要坦诚指出。
 
-[下载 with-love.zip](with-love.zip?raw=true) · [查看完整提示词](SKILL.md)
-
 ## 安装
 
-解压后，把整个 `with-love` 文件夹放进 Codex 的 `skills` 目录。可以按系统核对安装路径。
+在 Codex 的 `skills` 目录下新建 `with-love` 文件夹，打开 [SKILL.md](SKILL.md)，点击右上角的下载按钮，把文件保存到这个文件夹里。安装路径如下。
 
 - Windows 用户目录下的 `.codex\skills\with-love\SKILL.md`
 - macOS 和 Linux 上的 `~/.codex/skills/with-love/SKILL.md`
